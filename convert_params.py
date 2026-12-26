@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 学習済みパラメータ (theta_val.npy) をJSON形式に変換するスクリプト。
-WebUI用に docs/data/params.json を生成する。
+WebUI用に docs/quantum_drum_machine/data/params.json を生成する。
 """
 
 import json
@@ -58,8 +58,8 @@ def main():
         print("❌ No parts found. Check experiment directories.")
         return
 
-    os.makedirs("docs/data", exist_ok=True)
-    out_path = "docs/data/params.json"
+    os.makedirs("docs/quantum_drum_machine/data", exist_ok=True)
+    out_path = "docs/quantum_drum_machine/data/params.json"
     with open(out_path, "w") as f:
         json.dump(output, f)
 

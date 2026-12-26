@@ -4,7 +4,8 @@
 
 ## 🌐 Demo
 
-GitHub Pages: `https://kajitafirst.github.io/`
+GitHub Pages: `https://kajitafirst.github.io/quantum_drum_machine/`
+（トップページ: `https://kajitafirst.github.io/`）
 
 ## ✨ Features
 
@@ -17,16 +18,18 @@ GitHub Pages: `https://kajitafirst.github.io/`
 ## 🏗 Architecture
 
 ```
-docs/                     ← GitHub Pages公開ディレクトリ
-├── index.html            ← メインページ
-├── index.css             ← デザインシステム（ダークモード）
-├── data/
-│   └── params.json       ← 学習済み量子回路パラメータ
-└── js/
-    ├── quantum-sim.js    ← 量子回路シミュレータ（JS移植版）
-    ├── audio-engine.js   ← Web Audio ドラム合成エンジン
-    ├── visualizer.js     ← Canvas ビジュアライザ
-    └── app.js            ← アプリケーションロジック
+docs/                         ← GitHub Pages公開ディレクトリ
+├── index.html                ← トップページ（各ページへのリンク）
+└── quantum_drum_machine/
+    ├── index.html            ← メインページ
+    ├── index.css             ← デザインシステム（ダークモード）
+    ├── data/
+    │   └── params.json       ← 学習済み量子回路パラメータ
+    └── js/
+        ├── quantum-sim.js    ← 量子回路シミュレータ（JS移植版）
+        ├── audio-engine.js   ← Web Audio ドラム合成エンジン
+        ├── visualizer.js     ← Canvas ビジュアライザ
+        └── app.js            ← アプリケーションロジック
 ```
 
 ### 量子回路の構造 (MPS版)
@@ -59,7 +62,7 @@ python convert_params.py
 ```bash
 cd docs
 python -m http.server 8080
-# → http://localhost:8080
+# → http://localhost:8080/quantum_drum_machine/
 ```
 
 ## 📁 元のPythonプロジェクト
